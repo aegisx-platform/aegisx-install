@@ -1,3 +1,15 @@
+# [1.198.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.197.0...v1.198.0) (2026-11-23)
+
+
+### Bug Fixes
+
+* **purchase-orders:** รายงานผลตรวจรับ หน้าแรกจบที่ข้อเท็จจริง ตารางของที่รับขึ้นหน้า 2 ([7a30534](https://github.com/aegisx-platform/aegisx-starter/commit/7a30534ef52cdb2a85e277c8b01a689f6c7dd611))
+
+
+### Features
+
+* **purchase-orders:** รายงานผลตรวจรับเลือกจุดขึ้นหน้าใหม่ได้ + จัดบล็อกลงนามใหม่ ([8035246](https://github.com/aegisx-platform/aegisx-starter/commit/8035246cd8b1c36f1a739b4099cd6d4cb758993d))
+
 # [1.197.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.196.1...v1.197.0) (2026-11-20)
 
 
