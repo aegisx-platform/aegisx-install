@@ -1,3 +1,57 @@
+# [1.200.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.199.1...v1.200.0) (2026-12-06)
+
+
+### Bug Fixes
+
+* **dashboard:** correct PO pending, procurement/distribution views, current-year budget, hide patient name ([#675](https://github.com/aegisx-platform/aegisx-starter/issues/675)) ([8a0d346](https://github.com/aegisx-platform/aegisx-starter/commit/8a0d3460d8c2600e81f06cdc5d1451db82efb831))
+* **inventory:** ใบเบิกซ่อนชื่อผู้เบิก ใบจัดยาหลังจ่าย ปรับหน้าเติมยา (คลังใหญ่/ย่อย ข้อ 1-3) ([#673](https://github.com/aegisx-platform/aegisx-starter/issues/673)) ([767b00d](https://github.com/aegisx-platform/aegisx-starter/commit/767b00d91f3729b6ac25adecb9ec4a2e127c08c7))
+* **procurement:** เลขสัญญาในการ์ด PO, วิธี/ประเภท (ข) จาก DMS order, หน่วยราคากลางไม่รับตัวเลขรวม (จัดซื้อ 011269) ([#676](https://github.com/aegisx-platform/aegisx-starter/issues/676)) ([6aa6a96](https://github.com/aegisx-platform/aegisx-starter/commit/6aa6a96b7dcf7a614066c227788b027e0db5a005)), closes [#id](https://github.com/aegisx-platform/aegisx-starter/issues/id)
+
+
+### Features
+
+* **dashboard:** แยกจ่ายออกคลังย่อย/จ่ายผู้ป่วย และเตือนเมื่อโหลดข้อมูลไม่ครบ ([#682](https://github.com/aegisx-platform/aegisx-starter/issues/682)) ([8c3b3d0](https://github.com/aegisx-platform/aegisx-starter/commit/8c3b3d0ea1d479176d6062985953b381d15a255f))
+* **executive:** แท็บงบ/จัดซื้อ/สต็อก + ตัวเลขที่ควรโฟกัส ([#678](https://github.com/aegisx-platform/aegisx-starter/issues/678)) ([bcf1bf8](https://github.com/aegisx-platform/aegisx-starter/commit/bcf1bf84ff25ccc8bfa68d7d8071efc2c728ccf7))
+* **executive:** ผู้บริหารเข้าหน้าผู้บริหารตรงหลัง login ([#681](https://github.com/aegisx-platform/aegisx-starter/issues/681)) ([45c0ea3](https://github.com/aegisx-platform/aegisx-starter/commit/45c0ea36faf451fe2b884d3c24a0d9d78b6e658e))
+* **executive:** ไล่ตามสาย / ผลกระทบผู้ป่วย / คลังย่อยและหน่วยเบิก ([#680](https://github.com/aegisx-platform/aegisx-starter/issues/680)) ([2c9c0d8](https://github.com/aegisx-platform/aegisx-starter/commit/2c9c0d8d54d2e0b3a01e8d1c8fc933e01191ba32))
+* **executive:** หน้าผู้บริหาร (ภาพรวม) + role inventory-executive ([#677](https://github.com/aegisx-platform/aegisx-starter/issues/677)) ([d56ee93](https://github.com/aegisx-platform/aegisx-starter/commit/d56ee938a6398a4f35adc816b3c6a3bf2dc73b5f))
+* **import:** ตัวเลือกบังคับรหัสสามัญตอนนำเข้ายา ([#674](https://github.com/aegisx-platform/aegisx-starter/issues/674)) ([b11b31e](https://github.com/aegisx-platform/aegisx-starter/commit/b11b31e949df0625dd514daefc7f8736db08c209))
+* **manual:** เพิ่มคู่มือ 5 เรื่อง แผนงบ จัดซื้อ คลังใหญ่ (จ่ายยา/นับสต็อก) หน่วยเบิก ([#679](https://github.com/aegisx-platform/aegisx-starter/issues/679)) ([11d7fab](https://github.com/aegisx-platform/aegisx-starter/commit/11d7fab458aabcc8a26116cc4155efd55db94ae1))
+* **procurement:** ดึงประกาศ e-GP (RSS) ผูกกับ PR ในหน้าจัดซื้อรวม ([#683](https://github.com/aegisx-platform/aegisx-starter/issues/683)) ([c7c4072](https://github.com/aegisx-platform/aegisx-starter/commit/c7c4072f1e61777e9e0fe0bf2f4b98d30062975b))
+
+## [1.199.1](https://github.com/aegisx-platform/aegisx-starter/compare/v1.199.0...v1.199.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* **inventory:** ใบจัดใช้คงเหลือก่อนเบิกเดียวกับใบเบิก + ยอดใช้ 2 เดือนหน้าเบิก (ข้อ 4,9,10) ([#670](https://github.com/aegisx-platform/aegisx-starter/issues/670)) ([a89903c](https://github.com/aegisx-platform/aegisx-starter/commit/a89903cb7e556053a69469797e4391bc6f32198d))
+* **inventory:** ปรับใบเบิก/ใบจัดยาตามฟีดแบ็กคลังย่อย 031269 ([#669](https://github.com/aegisx-platform/aegisx-starter/issues/669)) ([1754e32](https://github.com/aegisx-platform/aegisx-starter/commit/1754e323ffe41ea6a00b996f8f1386ad5f79ddd8))
+* **inventory:** ยาที่คลังต้นทางไม่มีของยังขึ้นในใบจัดยา (ข้อ 12) ([#671](https://github.com/aegisx-platform/aegisx-starter/issues/671)) ([42eb35f](https://github.com/aegisx-platform/aegisx-starter/commit/42eb35f0d7e80730f73cb2bbbdd2aa8663ee50b6))
+
+# [1.199.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.198.0...v1.199.0) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** patch critical cross-spawn and websocket-driver vulnerabilities ([3d2a14a](https://github.com/aegisx-platform/aegisx-starter/commit/3d2a14ae676a1a377ea0702fc2422c1def46dd33))
+* **drugs:** บอกช่องที่ยาวเกินแทน "ข้อมูลยาวเกินกำหนด" และจำกัดช่องรหัสกระทรวงให้ตรงกับฐาน ([fd26911](https://github.com/aegisx-platform/aegisx-starter/commit/fd269116f6ec60ade655a87202ba7dff5ae8aad1))
+* **migrations:** run TMT enum migration outside a transaction so fresh installs migrate ([5595713](https://github.com/aegisx-platform/aegisx-starter/commit/55957133a6428246a737e1bff4b0a320a1bab012))
+* **procurement-tracker:** ส่งออก Excel ดึงทีละหน้าแทนการขอ limit เกิน 1000 ([e49d2e3](https://github.com/aegisx-platform/aegisx-starter/commit/e49d2e38c261ac252010e755e8cedcb61fe1525e))
+* **procurement-tracker:** ส่งออกได้แม้นับยอดไม่สำเร็จ + ครบเพดานพอดีไม่ error ([14270be](https://github.com/aegisx-platform/aegisx-starter/commit/14270be1e7ae0c3eefed3bb121a1c199ccff612f))
+* **procurement:** แก้ feedback จัดซื้อ 18/11 และ 24/11 ข้อที่ชัดแล้ว ([#661](https://github.com/aegisx-platform/aegisx-starter/issues/661)) ([0b06bd5](https://github.com/aegisx-platform/aegisx-starter/commit/0b06bd583a226383c17efeb004dbea4e3a60dfda))
+* **procurement:** บังคับเลือกคณะกรรมการตรวจรับ + ดึงชุดจาก PR ตอนเริ่มตรวจรับ ([#665](https://github.com/aegisx-platform/aegisx-starter/issues/665)) ([0ef6785](https://github.com/aegisx-platform/aegisx-starter/commit/0ef67855d6902ba82d400ed100c5af8ea35d3cee))
+* **procurement:** หน่วยในรายงานผลตรวจรับฯ เขียนตามสัญญา ไม่แปลเป็นไทย ([#663](https://github.com/aegisx-platform/aegisx-starter/issues/663)) ([decf970](https://github.com/aegisx-platform/aegisx-starter/commit/decf97002a5e3316abc2203f52b2b6a8fb669e0f))
+* **procurement:** หน้าติดตามจัดซื้อ (หน้ารวม) บังคับเลือกคณะกรรมการตรวจรับใน PR ([#666](https://github.com/aegisx-platform/aegisx-starter/issues/666)) ([9321419](https://github.com/aegisx-platform/aegisx-starter/commit/9321419ebb041990d49adb01f735d471a0536386)), closes [#665](https://github.com/aegisx-platform/aegisx-starter/issues/665)
+* **purchase-orders:** ขนาดบรรจุตัดรูปพหูพจน์ของ unit_name_en (Tablet(s) -> tablet) ([9b3ed09](https://github.com/aegisx-platform/aegisx-starter/commit/9b3ed0987321598070e0f9a868429c77bab58b66))
+* **purchase-orders:** รายงานผลตรวจรับ แสดงขนาดบรรจุ "หน่วยย่อย/หน่วยใหญ่" ใต้หัวราคาต่อหน่วย ([90f7e6e](https://github.com/aegisx-platform/aegisx-starter/commit/90f7e6e4194a8684e6c1158ef188c72116155bc8))
+* **receipts:** กรรมการตรวจรับเรียงตามที่ตั้งค่าคณะกรรมการไว้ ([#664](https://github.com/aegisx-platform/aegisx-starter/issues/664)) ([e51e7c6](https://github.com/aegisx-platform/aegisx-starter/commit/e51e7c61d3f4234b85431689e591193141e7d40f))
+
+
+### Features
+
+* **procurement-tracker:** ปุ่มส่งออก Excel บอกขอบเขตก่อนกด ([9d9cad6](https://github.com/aegisx-platform/aegisx-starter/commit/9d9cad6bb66ae0e22acc1c6c99264c207bcb3555))
+* **procurement:** ติ๊กไม่แสดงวันที่ในรายงานผลตรวจรับฯ ขออนุมัติเบิกจ่าย ([#662](https://github.com/aegisx-platform/aegisx-starter/issues/662)) ([39181d7](https://github.com/aegisx-platform/aegisx-starter/commit/39181d79af13f9a1643e0cafdae0c46bd8c71188))
+
 # [1.198.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.197.0...v1.198.0) (2026-11-23)
 
 
