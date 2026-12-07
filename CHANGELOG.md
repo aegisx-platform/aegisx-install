@@ -1,3 +1,22 @@
+# [1.201.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.200.0...v1.201.0) (2026-12-07)
+
+
+### Bug Fixes
+
+* **executive:** จัด layout หน้าผู้บริหารให้เต็มความกว้าง KPI 5 ใบอยู่แถวเดียว ([#689](https://github.com/aegisx-platform/aegisx-starter/issues/689)) ([b7bd206](https://github.com/aegisx-platform/aegisx-starter/commit/b7bd20689f9e6f5c76a2e4c605244875861caa1e))
+* **procurement:** backfill ประเภท (ข) ให้ PR เฉพาะเจาะจงที่มี PO แต่ไม่มีประเภท (จัดซื้อ 011269 ข้อ 3) ([#687](https://github.com/aegisx-platform/aegisx-starter/issues/687)) ([81bba99](https://github.com/aegisx-platform/aegisx-starter/commit/81bba997f50af6da4a6fe8e76a61172d500d2548))
+* **procurement:** return contract_number on PO so the PO zone shows the real contract number ([#685](https://github.com/aegisx-platform/aegisx-starter/issues/685)) ([637c292](https://github.com/aegisx-platform/aegisx-starter/commit/637c29218c9563ba24ce518bd5e894b161b9dd52))
+* **procurement:** ล้างหน่วยราคากลางที่เป็นราคารวม (จัดซื้อ 011269 ข้อ 4) ([#686](https://github.com/aegisx-platform/aegisx-starter/issues/686)) ([ad8387e](https://github.com/aegisx-platform/aegisx-starter/commit/ad8387ec094dbedeb07c858cf7e8df7f69b3de2d)), closes [#676](https://github.com/aegisx-platform/aegisx-starter/issues/676)
+
+
+### Features
+
+* **executive:** เพิ่มกราฟ 7 ตัวในหน้าผู้บริหาร (ภาพรวม/งบประมาณ/จัดซื้อ/สต็อก) ([#691](https://github.com/aegisx-platform/aegisx-starter/issues/691)) ([a4ddf17](https://github.com/aegisx-platform/aegisx-starter/commit/a4ddf1738f4ef2c838e585e859d9d4d1341caad0))
+* **procurement:** แนะนำเลข GF จากสัญญาที่ขั้น GFMIS - ใบสั่งซื้อ ([#693](https://github.com/aegisx-platform/aegisx-starter/issues/693)) ([1ff2a5c](https://github.com/aegisx-platform/aegisx-starter/commit/1ff2a5c5d0f531116ae521077443e5a6602a1a00))
+* **procurement:** บันทึกประวัติการแก้ไขฟิลด์ของ PR และ PO ([#688](https://github.com/aegisx-platform/aegisx-starter/issues/688)) ([1adbd35](https://github.com/aegisx-platform/aegisx-starter/commit/1adbd358b909f97e7788bced1788f3ec4452f8f6))
+* **procurement:** ส่งออก Excel หน้าระยะเวลาจัดซื้อ (รายใบ/ตามผู้ขาย ตามตัวกรอง) ([#692](https://github.com/aegisx-platform/aegisx-starter/issues/692)) ([b782e2b](https://github.com/aegisx-platform/aegisx-starter/commit/b782e2b2735d2d06605ad5a4bc33be3654f6047f))
+* **procurement:** แสดงประวัติการแก้ไข PR/PO ในหน้ารวม ([#690](https://github.com/aegisx-platform/aegisx-starter/issues/690)) ([f617b2a](https://github.com/aegisx-platform/aegisx-starter/commit/f617b2a01c3dceaddf443710d3f49d7d59157df9))
+
 # [1.200.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.199.1...v1.200.0) (2026-12-06)
 
 
