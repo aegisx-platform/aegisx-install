@@ -1,3 +1,10 @@
+# [1.203.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.202.0...v1.203.0) (2026-12-07)
+
+
+### Features
+
+* **document-dispatch:** ปิดลูปตีกลับ → แก้ไข → ส่งซ้ำ ของใบนำส่งเอกสาร ([#710](https://github.com/aegisx-platform/aegisx-starter/issues/710)) ([2c48cb5](https://github.com/aegisx-platform/aegisx-starter/commit/2c48cb50979cf72206e69a594afb8eaceaec2ead))
+
 # [1.202.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.201.1...v1.202.0) (2026-12-07)
 
 
