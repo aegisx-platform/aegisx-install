@@ -1,3 +1,18 @@
+# [1.202.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.201.1...v1.202.0) (2026-12-07)
+
+
+### Bug Fixes
+
+* **analytics:** รายงาน ABC-VEN วิเคราะห์ไม่ได้และตัวเลขผิด ([#708](https://github.com/aegisx-platform/aegisx-starter/issues/708)) ([b2587c0](https://github.com/aegisx-platform/aegisx-starter/commit/b2587c046494145edbfb09aed7df4f21f0641b42))
+* **his-sync:** record failed sync on connection and stop treating failed runs as success ([d1943b5](https://github.com/aegisx-platform/aegisx-starter/commit/d1943b5a6b5ac48b23e5d7e7638fa42470794942))
+* **picking-list:** hide QR on pick list print (flag PICK_LIST_QR_ENABLED, default off) ([#704](https://github.com/aegisx-platform/aegisx-starter/issues/704)) ([aa9e58e](https://github.com/aegisx-platform/aegisx-starter/commit/aa9e58e1bb2043f628de5975d2f0be6ed942a431))
+* **procurement:** DMS order กันหน่วยราคากลางเป็นราคารวม + default ประเภท (ข) ฝั่ง server และอ่านคอลัมน์ชีตตามหัวตาราง ([#706](https://github.com/aegisx-platform/aegisx-starter/issues/706)) ([594f5d3](https://github.com/aegisx-platform/aegisx-starter/commit/594f5d316145a4fbb574981a8c6f66143170a045))
+
+
+### Features
+
+* **procurement:** ซ่อนบล็อกหมายเหตุในใบตรวจรับเป็นค่าเริ่มต้น (print option) ([#705](https://github.com/aegisx-platform/aegisx-starter/issues/705)) ([5a36fa3](https://github.com/aegisx-platform/aegisx-starter/commit/5a36fa312d58731a566bbfe215398f54156aa4be))
+
 ## [1.201.1](https://github.com/aegisx-platform/aegisx-starter/compare/v1.201.0...v1.201.1) (2026-12-07)
 
 
