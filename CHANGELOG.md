@@ -1,3 +1,14 @@
+## [1.201.1](https://github.com/aegisx-platform/aegisx-starter/compare/v1.201.0...v1.201.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **disposal:** ปุ่มสร้างใบทำลายส่ง drug_id ผิด + ตรวจ lot/drug + ค้นยาฝั่ง server ([#698](https://github.com/aegisx-platform/aegisx-starter/issues/698)) ([6c6d658](https://github.com/aegisx-platform/aegisx-starter/commit/6c6d658c3dfc645ba60c31383a54fbfb8073cec6))
+* **stock-count:** items list 500 on new round, show drug name/unit, grant approve to main warehouse ([#702](https://github.com/aegisx-platform/aegisx-starter/issues/702)) ([6704740](https://github.com/aegisx-platform/aegisx-starter/commit/6704740ebc9d285bcbdcabc27a574fbc8332b1ba))
+* **stock-count:** select drugs.trade_name as drug_name (drugs.drug_name does not exist) ([#700](https://github.com/aegisx-platform/aegisx-starter/issues/700)) ([c59c644](https://github.com/aegisx-platform/aegisx-starter/commit/c59c644fa8e0a17d1052272cab642d44bc9141f7))
+* **stock-count:** แก้ join หน่วยนับ (drugs.base_unit_id ไม่มีอยู่จริง) ([#699](https://github.com/aegisx-platform/aegisx-starter/issues/699)) ([86c2e39](https://github.com/aegisx-platform/aegisx-starter/commit/86c2e3966f408bba7ee0ddc2ba64d006240c1997))
+* **web:** make executive dashboard responsive for phones ([#696](https://github.com/aegisx-platform/aegisx-starter/issues/696)) ([3e9bfc7](https://github.com/aegisx-platform/aegisx-starter/commit/3e9bfc71585f14e5ab0cf4df6cfcf85693aba9b4))
+
 # [1.201.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.200.0...v1.201.0) (2026-12-07)
 
 
