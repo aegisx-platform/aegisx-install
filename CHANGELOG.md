@@ -1,3 +1,11 @@
+## [1.203.1](https://github.com/aegisx-platform/aegisx-starter/compare/v1.203.0...v1.203.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **api:** ใบเบิกรายละเอียด 500 เมื่อลอตมีวันหมดอายุปีผิดปกติ ([#713](https://github.com/aegisx-platform/aegisx-starter/issues/713)) ([0f5865c](https://github.com/aegisx-platform/aegisx-starter/commit/0f5865c4e7bbf725dc1a074af87b10f073e46e25))
+* **executive:** clearer VEN labels, budget chart and prior-year no-data ([#712](https://github.com/aegisx-platform/aegisx-starter/issues/712)) ([9801be5](https://github.com/aegisx-platform/aegisx-starter/commit/9801be54ffd076146ef447ab86307e5d1098a5c8))
+
 # [1.203.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.202.0...v1.203.0) (2026-12-07)
 
 
