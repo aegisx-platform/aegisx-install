@@ -1,3 +1,16 @@
+# [1.204.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.203.1...v1.204.0) (2026-12-09)
+
+
+### Bug Fixes
+
+* **purchase-orders:** ตัดมูลค่าและจำกัดเส้นทาง PO ฝั่ง API สำหรับคลังย่อย ([#716](https://github.com/aegisx-platform/aegisx-starter/issues/716)) ([c4ca6ce](https://github.com/aegisx-platform/aegisx-starter/commit/c4ca6ce9a0c4aa6f3a945c8010cdba44e9702cc6))
+* **web:** support deploy under a reverse-proxy subpath (BASE_HREF) ([#717](https://github.com/aegisx-platform/aegisx-starter/issues/717)) ([12c70c4](https://github.com/aegisx-platform/aegisx-starter/commit/12c70c4d5bb5901416ed9bb7943816782cd48b58))
+
+
+### Features
+
+* **sub-warehouse:** หน้าติดตามรับเวชภัณฑ์ + ชื่อสถานะใบเบิก (081269 ข้อ 1-2) ([#715](https://github.com/aegisx-platform/aegisx-starter/issues/715)) ([9f278c3](https://github.com/aegisx-platform/aegisx-starter/commit/9f278c3251e4067f114f85bebfc250f50a184b4c))
+
 ## [1.203.1](https://github.com/aegisx-platform/aegisx-starter/compare/v1.203.0...v1.203.1) (2026-12-08)
 
 

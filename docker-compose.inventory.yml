@@ -169,6 +169,8 @@ services:
       APP_VERSION: ${APP_VERSION:-1.0.0}
       ENABLE_ANALYTICS: ${ENABLE_ANALYTICS:-false}
       ENABLE_DEBUG: ${ENABLE_DEBUG:-false}
+      # Subpath deploy behind a reverse proxy, e.g. /smartstock/ (default / = root)
+      BASE_HREF: ${BASE_HREF:-/}
     ports:
       - '${WEB_PORT:-8080}:8080'
     healthcheck:
