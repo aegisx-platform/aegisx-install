@@ -1,3 +1,12 @@
+## [1.204.1](https://github.com/aegisx-platform/aegisx-starter/compare/v1.204.0...v1.204.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deploy:** ./aegisx update เติม BASE_HREF (web) และ WEB_URL (api) ลง docker-compose.yml เดิม ([#721](https://github.com/aegisx-platform/aegisx-starter/issues/721)) ([6a983c7](https://github.com/aegisx-platform/aegisx-starter/commit/6a983c7e7efb9ba5424c9ae5a4111f85f7091ed0))
+* **web:** client error log endpoint follows runtime apiUrl (subpath deploy) ([#720](https://github.com/aegisx-platform/aegisx-starter/issues/720)) ([687555b](https://github.com/aegisx-platform/aegisx-starter/commit/687555b07278e91eb6f436b18c20a34e502f1374))
+* **web:** รูปยา/ลิงก์ portal ใต้ subpath /smartstock ([#719](https://github.com/aegisx-platform/aegisx-starter/issues/719)) ([17899c0](https://github.com/aegisx-platform/aegisx-starter/commit/17899c05ebaa080158b8d89bde4aa60560d36263))
+
 # [1.204.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.203.1...v1.204.0) (2026-12-09)
 
 

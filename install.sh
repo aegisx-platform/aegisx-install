@@ -887,8 +887,8 @@ validate_and_fix_env_vars() {
 # เติมบรรทัด map ที่ขาดใต้ api: environment: ต่อจาก SESSION_SECRET (มีเฉพาะ api)
 # สำรองไฟล์ก่อน · ตรวจด้วย `docker compose config` · ไม่ผ่าน = คืนไฟล์เดิม
 # เพิ่มตัวแปรใหม่: ต่อท้าย ENV_MAPPING_VARS / ENV_MAPPING_DEFAULTS (default = ค่าใน template)
-ENV_MAPPING_VARS=(RATE_LIMIT_MAX SYSTEM_RESET_ENABLED SYSTEM_RESET_SKIP_BACKUP BACKUP_DIR BACKUP_SERVICE_URL)
-ENV_MAPPING_DEFAULTS=(1000 false false /backups http://backup:8099)
+ENV_MAPPING_VARS=(RATE_LIMIT_MAX SYSTEM_RESET_ENABLED SYSTEM_RESET_SKIP_BACKUP BACKUP_DIR BACKUP_SERVICE_URL WEB_URL)
+ENV_MAPPING_DEFAULTS=(1000 false false /backups http://backup:8099 http://localhost:8080)
 
 ensure_compose_env_mappings() {
     local compose="docker-compose.yml"
@@ -927,6 +927,36 @@ ensure_compose_env_mappings() {
     else
         cp "$backup" "$compose"
         echo -e "${YELLOW}⚠️  เติม env${names} แล้ว docker compose config ไม่ผ่าน — คืนไฟล์เดิม เติมเองใต้ api: environment:${NC}"
+    fi
+}
+
+# ── ensure_compose_web_env ────────────────────────────────────────────────────
+# BASE_HREF อยู่ใต้ web: environment (ไม่ใช่ api) จึงเติมด้วย ensure_compose_env_mappings ไม่ได้
+# compose รุ่นเก่าไม่มีบรรทัดนี้ → ตั้ง BASE_HREF ใน .env แล้ว web ก็ยังเสิร์ฟที่ root
+# (deploy ใต้ /smartstock/ ต้องใช้) เติมต่อจาก ENABLE_DEBUG ซึ่งมีเฉพาะ web
+ensure_compose_web_env() {
+    local compose="docker-compose.yml"
+    [ -f "$compose" ] || return 0
+    grep -qE "^[[:space:]]+BASE_HREF:" "$compose" && return 0
+    if ! grep -qE "^[[:space:]]+ENABLE_DEBUG:" "$compose"; then
+        echo -e "${YELLOW}⚠️  docker-compose.yml ไม่มี BASE_HREF และหา web: environment ไม่เจอ — เติมเองใต้ web: BASE_HREF: \${BASE_HREF:-/}${NC}"
+        return 0
+    fi
+    local backup="${compose}.pre-env.$(date +%Y%m%d_%H%M%S)"
+    cp "$compose" "$backup"
+    awk '
+        !done && /^[[:space:]]+ENABLE_DEBUG:/ {
+            print
+            match($0, /^[[:space:]]+/); ind = substr($0, 1, RLENGTH)
+            print ind "BASE_HREF: ${BASE_HREF:-/}"
+            done = 1; next
+        }
+        { print }' "$backup" > "$compose"
+    if docker compose config -q >/dev/null 2>&1; then
+        echo -e "  ${GREEN}✅ เติม env ใน docker-compose.yml: BASE_HREF (ไฟล์เดิม: $backup)${NC}"
+    else
+        cp "$backup" "$compose"
+        echo -e "${YELLOW}⚠️  เติม BASE_HREF แล้ว docker compose config ไม่ผ่าน — คืนไฟล์เดิม เติมเองใต้ web: environment:${NC}"
     fi
 }
 
@@ -1542,6 +1572,7 @@ case "${1:-help}" in
         validate_and_fix_env_vars
         # compose ที่ติดตั้งรุ่นเก่าไม่มี env ของรุ่นใหม่ — เติมก่อน up -d จะได้ recreate api ทีเดียว
         ensure_compose_env_mappings
+        ensure_compose_web_env
         ensure_compose_logging
         ensure_compose_backup_service
 
