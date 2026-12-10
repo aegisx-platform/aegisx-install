@@ -1,3 +1,19 @@
+# [1.205.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.204.1...v1.205.0) (2026-12-10)
+
+
+### Bug Fixes
+
+* **dmsic:** ตรวจ expire ≤ 6 ปีก่อนส่ง นับเป็นแถว และหน้าตรวจข้อมูลรายแฟ้ม ([#728](https://github.com/aegisx-platform/aegisx-starter/issues/728)) ([2671428](https://github.com/aegisx-platform/aegisx-starter/commit/2671428d911f36d5fe6d1c3edca8a992153f887c))
+* **inventory:** grant fiscalYears:read to sub-warehouse; show fiscal-year warning again ([#726](https://github.com/aegisx-platform/aegisx-starter/issues/726)) ([e2f9769](https://github.com/aegisx-platform/aegisx-starter/commit/e2f976917ac798b6fc71cc10fd62f6280074a8a4))
+* **settings:** hide unused data-migration card from settings launcher ([#727](https://github.com/aegisx-platform/aegisx-starter/issues/727)) ([48e661a](https://github.com/aegisx-platform/aegisx-starter/commit/48e661ae96608a744fa9bb3eb2ee19433aef1ff8))
+* **web:** hide fiscal-year warning on sub-warehouse tracking page; default new drug group to active ([#725](https://github.com/aegisx-platform/aegisx-starter/issues/725)) ([cc2ed5c](https://github.com/aegisx-platform/aegisx-starter/commit/cc2ed5c652a10b356b7c424bb27c9a2651d62ea6))
+
+
+### Features
+
+* **drug-groups:** กลุ่มแม่-กลุ่มย่อย (081269 ข้อ 29) ([#724](https://github.com/aegisx-platform/aegisx-starter/issues/724)) ([4744869](https://github.com/aegisx-platform/aegisx-starter/commit/4744869d575928f2c83cb17228e592ceaa21316f))
+* **receipts:** ประเภทรับเข้า ยาที่รับจากการผลิตเอง (081269 ข้อ 28) ([#723](https://github.com/aegisx-platform/aegisx-starter/issues/723)) ([7f145d1](https://github.com/aegisx-platform/aegisx-starter/commit/7f145d1d7997a2040ddef155fce29104e231b240))
+
 ## [1.204.1](https://github.com/aegisx-platform/aegisx-starter/compare/v1.204.0...v1.204.1) (2026-12-09)
 
 
