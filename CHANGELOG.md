@@ -1,3 +1,10 @@
+# [1.207.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.206.0...v1.207.0) (2026-12-14)
+
+
+### Features
+
+* **generics:** แยก generic ผลิตเอง (is_local) พร้อมป้าย ตัวกรอง และคอลัมน์นำเข้า ([#734](https://github.com/aegisx-platform/aegisx-starter/issues/734)) ([d7ae6bc](https://github.com/aegisx-platform/aegisx-starter/commit/d7ae6bc2a64c95421d78a279f90a15c52794ff9f))
+
 # [1.206.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.205.0...v1.206.0) (2026-12-14)
 
 
