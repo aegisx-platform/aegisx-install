@@ -1,3 +1,15 @@
+# [1.206.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.205.0...v1.206.0) (2026-12-14)
+
+
+### Bug Fixes
+
+* **web:** redirect ไป login ต้องเคารพ base href /smartstock/ ([#732](https://github.com/aegisx-platform/aegisx-starter/issues/732)) ([424e43c](https://github.com/aegisx-platform/aegisx-starter/commit/424e43c2aedecde480def59b0d1f269e5c8dfbbc))
+
+
+### Features
+
+* **inventory:** คลังใหญ่ 091069 — ยาผลิตเอง/หลายกลุ่มยาในใบเบิก/หมวดยาผลิตเอง/รายงานผลตรวจรับ ([#731](https://github.com/aegisx-platform/aegisx-starter/issues/731)) ([6b872a5](https://github.com/aegisx-platform/aegisx-starter/commit/6b872a507d337dc890e9bec5d4a86840c177ddfb))
+
 # [1.205.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.204.1...v1.205.0) (2026-12-10)
 
 
