@@ -1,3 +1,22 @@
+# [1.208.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.207.0...v1.208.0) (2026-12-16)
+
+
+### Bug Fixes
+
+* **inventory:** scope stock/expiry alert summaries to the selected location ([#737](https://github.com/aegisx-platform/aegisx-starter/issues/737)) ([14042d2](https://github.com/aegisx-platform/aegisx-starter/commit/14042d29855c87ef2769060b7570f602e72d67d7))
+
+
+### Features
+
+* **inventory:** คลังใหญ่แจ้งจัดซื้อติดตาม PO เกิน 7 วันและจัดซื้อตอบกลับ ([#743](https://github.com/aegisx-platform/aegisx-starter/issues/743)) ([9bbf768](https://github.com/aegisx-platform/aegisx-starter/commit/9bbf768e123e883a9071797b469783f535f8505c))
+* **inventory:** ประวัติการแก้ไขใบนำส่งเอกสาร ([#742](https://github.com/aegisx-platform/aegisx-starter/issues/742)) ([501c00d](https://github.com/aegisx-platform/aegisx-starter/commit/501c00d5ed51aec9f45ce9e34b86eb06387de98e))
+* **inventory:** เปลี่ยนเหตุผลรับของไม่ครบเป็น จำนวนไม่ครบ/lot ไม่ตรง/จ่ายยาผิดชนิด/อื่นๆ ([#736](https://github.com/aegisx-platform/aegisx-starter/issues/736)) ([29bbccc](https://github.com/aegisx-platform/aegisx-starter/commit/29bbccca4471060ce7738591b6d6e9340450ffcd))
+* **inventory:** เพิ่มขั้น ลงรับด่วน ในเส้นเวลาจัดซื้อ PO ([#744](https://github.com/aegisx-platform/aegisx-starter/issues/744)) ([32ee451](https://github.com/aegisx-platform/aegisx-starter/commit/32ee4512b290fa7059c4682d561dfdb9a563ef30))
+* **inventory:** ส่งออก excel แจ้งสั่งซื้อ เลือกช่วงอัตราใช้และจำนวนแนะนำ ([#741](https://github.com/aegisx-platform/aegisx-starter/issues/741)) ([48d6179](https://github.com/aegisx-platform/aegisx-starter/commit/48d6179bf593316d56077daddeb6e5b8ae30fa2c))
+* **inventory:** ส่งออกทะเบียนคงคลังเป็น Excel ตามตัวกรอง ([#738](https://github.com/aegisx-platform/aegisx-starter/issues/738)) ([c855b47](https://github.com/aegisx-platform/aegisx-starter/commit/c855b476a3e2f2aba1ed08df5f81292deff94664))
+* **inventory:** ส่งออกรายงานการรับของจากใบเบิกเป็น Excel ([#739](https://github.com/aegisx-platform/aegisx-starter/issues/739)) ([0388477](https://github.com/aegisx-platform/aegisx-starter/commit/0388477818a85e5ba3df4b333c8720070718150e))
+* **inventory:** หมายเหตุต่อล็อตตอนรับของ + แก้ภายหลังที่ Stock Card ([#740](https://github.com/aegisx-platform/aegisx-starter/issues/740)) ([c4c2c9c](https://github.com/aegisx-platform/aegisx-starter/commit/c4c2c9c74816e2e46bdcc4de666e86d9c79823b3))
+
 # [1.207.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.206.0...v1.207.0) (2026-12-14)
 
 
