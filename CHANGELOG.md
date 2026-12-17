@@ -1,3 +1,28 @@
+# [1.210.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.209.0...v1.210.0) (2026-12-17)
+
+
+### Features
+
+* **inventory:** รายงานยอดเบิกรายหน่วยเบิก ตามช่วงวันที่ พร้อมราคา (หน้าจอ + Excel + พิมพ์) ([#755](https://github.com/aegisx-platform/aegisx-starter/issues/755)) ([14b16c3](https://github.com/aegisx-platform/aegisx-starter/commit/14b16c3c3a25bddb253c6cab28c44b677116cfb5))
+* **inventory:** แสดงราคาและยอดรวมในใบเบิกยา/ใบจัดยา ([#754](https://github.com/aegisx-platform/aegisx-starter/issues/754)) ([aa6fee3](https://github.com/aegisx-platform/aegisx-starter/commit/aa6fee30c194933ad315c590172e045613e6e30b))
+* **procurement:** สรุปเจ้าหนี้การค้าตามช่วงวันที่ ([#756](https://github.com/aegisx-platform/aegisx-starter/issues/756)) ([2094725](https://github.com/aegisx-platform/aegisx-starter/commit/209472543dc3b9b3433f9bc40b2ba0aab4ad698e))
+
+# [1.209.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.208.0...v1.209.0) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump vite to 7.3.8 (GHSA-p4f5-76q4-ffq7, critical dev-server RCE) ([#753](https://github.com/aegisx-platform/aegisx-starter/issues/753)) ([550abd0](https://github.com/aegisx-platform/aegisx-starter/commit/550abd096aead0cd1816054965937c8cd2ffe82e))
+* **procurement:** move closing sentence under ข้อเสนอ in inspection memo ([#746](https://github.com/aegisx-platform/aegisx-starter/issues/746)) ([fc5ad7e](https://github.com/aegisx-platform/aegisx-starter/commit/fc5ad7e59196564eec061ac85487f85f4cb13b79))
+
+
+### Features
+
+* **inventory:** แท็บแนวโน้มย้อนหลังของวิเคราะห์สต็อก (snapshot รายคืน) ([#750](https://github.com/aegisx-platform/aegisx-starter/issues/750)) ([78ccc94](https://github.com/aegisx-platform/aegisx-starter/commit/78ccc9457cee19543a36dc3788241dcc93c7b312))
+* **inventory:** รายงานกลางวิเคราะห์สต็อก (สุขภาพสต็อก, รายการยา, Lot และหมดอายุ) ([#749](https://github.com/aegisx-platform/aegisx-starter/issues/749)) ([dc768f4](https://github.com/aegisx-platform/aegisx-starter/commit/dc768f4e2425db36fddb9ea8dc37d81c1b9ad9e2))
+* **procurement:** show GPSC code before GPU line in tracker list and detail dialog ([#747](https://github.com/aegisx-platform/aegisx-starter/issues/747)) ([dcc3aaa](https://github.com/aegisx-platform/aegisx-starter/commit/dcc3aaa740fd2e1428ce6438c87f6ec5eaecd5f9))
+* **sub-warehouse:** add 'ระหว่างจัดซื้อ' tab to stock register showing PR/PO/receipt stage per drug ([#748](https://github.com/aegisx-platform/aegisx-starter/issues/748)) ([a153285](https://github.com/aegisx-platform/aegisx-starter/commit/a153285408db20ce8b1a016900e1bf99b2257ea1))
+
 # [1.208.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.207.0...v1.208.0) (2026-12-16)
 
 
