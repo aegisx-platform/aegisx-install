@@ -1,3 +1,10 @@
+# [1.211.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.210.0...v1.211.0) (2026-12-18)
+
+
+### Features
+
+* **inventory:** ส่งออก Excel คงคลัง/จัดซื้อ/รับเวชภัณฑ์ เพิ่ม pack size และเลข 9 หลัก ([#759](https://github.com/aegisx-platform/aegisx-starter/issues/759)) ([215b825](https://github.com/aegisx-platform/aegisx-starter/commit/215b825925675faf5a26300586b6dfe69a282221))
+
 # [1.210.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.209.0...v1.210.0) (2026-12-17)
 
 
