@@ -1,3 +1,13 @@
+# [1.212.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.211.0...v1.212.0) (2026-12-20)
+
+
+### Features
+
+* **inventory:** link lot-conflict dialog to whole-lot correction when lot already moved ([#763](https://github.com/aegisx-platform/aegisx-starter/issues/763)) ([aa9b5a4](https://github.com/aegisx-platform/aegisx-starter/commit/aa9b5a40f8e2f06ec40416c4ffd76ce316ee3399))
+* **inventory:** manual internal-use dispensing (no HN) and dispensing list page for sub-warehouses ([#766](https://github.com/aegisx-platform/aegisx-starter/issues/766)) ([789d610](https://github.com/aegisx-platform/aegisx-starter/commit/789d6109ae3c590718fc44f602b6074235c4f649))
+* **inventory:** show lot correction history from lot registry tab ([#762](https://github.com/aegisx-platform/aegisx-starter/issues/762)) ([5b1f0c8](https://github.com/aegisx-platform/aegisx-starter/commit/5b1f0c870c711049e7ae6be737a2a7139bf151ea))
+* **users:** redesign user list and editor — single-row filters, warehouse/department filter, wide editor drawer ([#765](https://github.com/aegisx-platform/aegisx-starter/issues/765)) ([248ead1](https://github.com/aegisx-platform/aegisx-starter/commit/248ead1f847d336abc096782d76cbb686995ebd8))
+
 # [1.211.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.210.0...v1.211.0) (2026-12-18)
 
 
