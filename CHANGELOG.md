@@ -1,3 +1,10 @@
+# [1.213.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.212.0...v1.213.0) (2026-12-20)
+
+
+### Features
+
+* **api-mcp:** add MCP server for live system API (per-user opt-in) ([#764](https://github.com/aegisx-platform/aegisx-starter/issues/764)) ([f35b384](https://github.com/aegisx-platform/aegisx-starter/commit/f35b384f8c612d166dfb4309a5fcad0a85d0476b))
+
 # [1.212.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.211.0...v1.212.0) (2026-12-20)
 
 
