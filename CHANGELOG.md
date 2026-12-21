@@ -1,3 +1,10 @@
+## [1.213.1](https://github.com/aegisx-platform/aegisx-starter/compare/v1.213.0...v1.213.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **procurement:** เรียง จน. ตามเลข PO, วันที่รับตรงกันทุกหน้า, ยอดจัดสรรและช่องลงนามรายงานตรวจรับ ([#769](https://github.com/aegisx-platform/aegisx-starter/issues/769)) ([bbf4543](https://github.com/aegisx-platform/aegisx-starter/commit/bbf454304f4e1209820758d8f324ecf34bed7561))
+
 # [1.213.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.212.0...v1.213.0) (2026-12-20)
 
 
