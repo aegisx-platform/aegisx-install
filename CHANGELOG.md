@@ -1,3 +1,23 @@
+## [1.214.1](https://github.com/aegisx-platform/aegisx-starter/compare/v1.214.0...v1.214.1) (2026-12-24)
+
+
+### Bug Fixes
+
+* **print:** แสดงตัวเลือกไม่พิมพ์ลายเซ็นผู้อำนวยการในทุกจุดที่พิมพ์ใบเสนอลงนาม ([9beb69f](https://github.com/aegisx-platform/aegisx-starter/commit/9beb69f6b72eb5bbe28335402e9fd0b3e3a92479)), closes [#773](https://github.com/aegisx-platform/aegisx-starter/issues/773)
+
+# [1.214.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.213.1...v1.214.0) (2026-12-22)
+
+
+### Bug Fixes
+
+* **ap-register:** default register date to today; align inspection closing paragraph indent ([#771](https://github.com/aegisx-platform/aegisx-starter/issues/771)) ([5d5f5af](https://github.com/aegisx-platform/aegisx-starter/commit/5d5f5afc7acf9aab50366187eabbdffe00fc1ac7))
+
+
+### Features
+
+* **inspection:** ตัวเลือกไม่แสดงชื่อ+ตำแหน่งผู้อำนวยการตอนพิมพ์ใบเสนอลงนาม ([#773](https://github.com/aegisx-platform/aegisx-starter/issues/773)) ([05c9dac](https://github.com/aegisx-platform/aegisx-starter/commit/05c9dacf937960516fe728e23fdae9ea11978b3d))
+* **web:** show user full name in navbar ([#772](https://github.com/aegisx-platform/aegisx-starter/issues/772)) ([09e767e](https://github.com/aegisx-platform/aegisx-starter/commit/09e767ea1cadd4b636a2d9b6c147fc75fbad5000))
+
 ## [1.213.1](https://github.com/aegisx-platform/aegisx-starter/compare/v1.213.0...v1.213.1) (2026-12-21)
 
 
