@@ -1,3 +1,19 @@
+# [1.215.0](https://github.com/aegisx-platform/aegisx-starter/compare/v1.214.1...v1.215.0) (2026-12-25)
+
+
+### Bug Fixes
+
+* **inventory:** การ์ดคลังย่อยระบุชื่อสิทธิ์ตรงกับ role จริง ให้ผู้ช่วย AI ยังลิงก์ได้ ([62a74db](https://github.com/aegisx-platform/aegisx-starter/commit/62a74dbaf3ae310824ca288430b4af482c6c917e))
+* **inventory:** การ์ดทะเบียนยาคงคลังของคลังย่อยมองเห็นได้ และอัปเดตทะเบียนหน้าจอ AI ([377a568](https://github.com/aegisx-platform/aegisx-starter/commit/377a5680e98df9e35251033ca7f09090d474ad45))
+
+
+### Features
+
+* **inventory:** คลังย่อยดูรายงานยอดเบิกได้ เฉพาะคลังของตัวเอง ([d88ac2f](https://github.com/aegisx-platform/aegisx-starter/commit/d88ac2f1429e8c4b80dc47a3d9a99a15f88aa32c))
+* **inventory:** คลังย่อยเหลือแถบบนแค่ปุ่มย้อนกลับ ย้ายเมนูมาเป็นการ์ดในหน้าหลัก ([3db1482](https://github.com/aegisx-platform/aegisx-starter/commit/3db148200d53f106b427ebfa3bde6c8f3c911ca9))
+* **inventory:** คืนเมนูใช้ประจำบนแถบคลังย่อย รวมทะเบียนยาคงคลังและทะเบียนตัดจ่าย ([c4cffa3](https://github.com/aegisx-platform/aegisx-starter/commit/c4cffa39277141d8203fa580666875176289e032))
+* **inventory:** เอาตัดจ่ายและทะเบียนตัดจ่ายออกจากแถบบนคลังย่อย ([4645442](https://github.com/aegisx-platform/aegisx-starter/commit/4645442a9fdabf3de4ec7055b446d4f7ef2fc162))
+
 ## [1.214.1](https://github.com/aegisx-platform/aegisx-starter/compare/v1.214.0...v1.214.1) (2026-12-24)
 
 
